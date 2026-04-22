@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact | Vimal</title>
+    <link rel="stylesheet" href="firee.css">
+</head>
+<body>
+
+    <header>
+        <nav class="nav-container">
+           <div class="logo"><a href="fire.html">MINE</a></div>
+            <ul class="nav-links">
+                <li><a href="fire.html">Home</a></li>
+      
+                <li><a href="about.html">About</a></li>
+                <li><a href="#">Portfolio</a></li>
+                <li><a href="#">Blog</a></li>
+                <li><a href="#" class="active">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="contact-section" class="contact">
+        <div class="contact-container">
+            <h2>Let's Connect</h2>
+            <p>Have a project in mind for Infinite Solutions? Drop a message!</p>
+            
+            <form action="#" method="POST" class="contact-form">
+                <input type="text" name="name" placeholder="Your Name" required>
+                <input type="email" name="email" placeholder="Your Email" required>
+                <textarea name="message" rows="5" placeholder="How can I help you?" required></textarea>
+                <button type="submit" class="send-btn">Send Message</button>
+            </form>
+        </div>
+    </section>
+
+    <script>
+        document.querySelector('.contact-form').addEventListener('submit', function(e) {
+            e.preventDefault();
+            alert('Submitted successfully');
+            window.location.href = 'fire.html';
+        });
+    </script>
+
+</body>
+</html>
